@@ -73,7 +73,7 @@ export default function Header({
           <div className="min-w-0">
             <div className="flex items-center gap-2.5">
               <h1 className="font-display text-xl font-bold tracking-[-0.025em] text-[#3D52A0] sm:text-[22px]">
-                Saanjh
+                Saanjha
               </h1>
               <span className="hidden rounded-full border border-[#ADBBDA]/70 bg-white/55 px-2.5 py-0.5 text-[11px] font-medium tracking-wide text-[#8697C4] sm:inline-flex">
                 Winter Drive

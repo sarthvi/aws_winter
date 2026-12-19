@@ -82,7 +82,7 @@ export default function App() {
         const message =
           err instanceof ApiError
             ? err.message
-            : 'Unable to reach the Saanjh API. Please check your connection and try again.';
+            : 'Unable to reach the Saanjha API. Please check your connection and try again.';
         setErrorBanner({ message, variant: 'error' });
       } finally {
         if (!signal?.aborted) {
@@ -348,7 +348,7 @@ export default function App() {
         {/* Quiet Editorial Footer */}
         <footer className="mt-12 flex flex-col items-center justify-between gap-2 border-t border-[#ADBBDA]/40 pt-5 text-xs text-[#7E8DB6] sm:flex-row">
           <p className="font-medium tracking-wide">
-            Saanjh · Winter Donation Tracker
+            Saanjha · Winter Donation Tracker
           </p>
           <p className="text-[#8697C4]">
             Live serverless sync via AWS API Gateway &amp; DynamoDB

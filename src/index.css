@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 @theme {
-  /* Exact Saanjh Metallic Chic Palette */
+  /* Exact Saanjha Metallic Chic Palette */
   --color-indigo-slate: #3D52A0;
   --color-periwinkle: #7091E6;
   --color-cool-steel: #8697C4;
@@ -370,7 +370,7 @@
 }
 
 /* =====================================================================
-   Saanjh Winter Typography, Badges & Contrast Overrides (CSS-only)
+   Saanjha Winter Typography, Badges & Contrast Overrides (CSS-only)
    ===================================================================== */
 
 /* Headings */
