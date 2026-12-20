@@ -1,5 +1,5 @@
-# Sanjha – Sharing More. Wasting Less.
-### A Community-Driven and Coordinated Resource-Sharing Platform
+# Saanjha – Sharing More. Wasting Less.
+### "Saanjha-Angan":A Community-Driven and Coordinated Resource-Sharing Platform
 
 In Indian culture, sharing has always been a cherished tradition passed down through generations. Sanjha carries this value forward by connecting people and making surplus resources accessible to those who need them.
 
@@ -13,7 +13,7 @@ At the same time, individuals who could benefit from these resources may not kno
 
 ## 2. Our Solution
 
-Sanjha is a community-driven platform that brings people together through coordinated resource sharing.
+Saanjha is a community-driven platform that brings people together through coordinated resource sharing.
 
 It allows users to list surplus products, discover available resources, and claim items they need. By providing product details, quantity tracking, pickup information, and availability status, Sanjha makes sharing more accessible and organised.
 
@@ -121,7 +121,7 @@ npm run build
 
 ## 7. Environment Variables
 
-Sanjha uses AWS services for its backend integration. Any required configuration values should be provided through environment variables.
+Saanjha uses AWS services for its backend integration. Any required configuration values should be provided through environment variables.
 
 1. Create a `.env` file in the project root if required by the application.
 2. Add the actual environment variable names and values used by the project.
@@ -162,8 +162,8 @@ The frontend communicates with the backend through API Gateway. Lambda handles b
 ## 11. Project Links
 
 - **GitHub Repository:** https://github.com/sarthvi/aws_winter
-- **Live Application:** [Add AWS Amplify Deployment URL]
-- **YouTube Demonstration:** [Add YouTube Video URL]
+- **Live Application:** https://aws-winter.amplify.app
+- **YouTube Demonstration:** https://youtu.be/Z1MBlK1PKy4
 
 ## 12. Team Member
 
@@ -180,6 +180,6 @@ Student at IET DAVV Indore (3rd year Computer Science with Business Systems)
 
 No separate open-source license has currently been specified for this project.
 
-### Sanjha – "Sharing more, Wasting less".
+### Saanjha – "Sharing more, Wasting less".
 
 **Let's keep the spirit of sharing alive.**
